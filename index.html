@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreya Dii Comedy Court 😂</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ff512f,#dd2476);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px;
+}
+
+.box {
+  background: #ffffff20;
+  backdrop-filter: blur(10px);
+  border: 2px solid #ffffff50;
+  border-radius: 25px;
+  padding: 28px 20px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 35px #0004;
+}
+
+h1 {
+  font-size: 29px;
+}
+
+.emoji {
+  font-size: 65px;
+  margin: 15px;
+}
+
+p {
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 22px;
+  margin: 9px;
+  background: #fff;
+  color: #d72868;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.93);
+}
+
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+  min-height: 90px;
+  line-height: 1.7;
+}
+
+.small {
+  font-size: 12px;
+  opacity: .8;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+  <div class="emoji">⚖️😂</div>
+
+  <h1>THE COMEDY COURT</h1>
+
+  <h2>Shreya Dii vs Rohan</h2>
+
+  <p>🚨 IMPORTANT NOTICE 🚨</p>
+
+  <p>
+    Shreya Dii has been officially accused
+    of being TOO CUTE and TOO BOSSY! 🤣
+  </p>
+
+  <button onclick="start()">Start Investigation 🔍</button>
+
+  <div id="result"></div>
+
+  <div id="buttons" style="display:none">
+
+    <button onclick="excuse()">Rohan's Excuse 🤓</button>
+
+    <button onclick="punishment()">Punishment 😂</button>
+
+    <button onclick="award()">Final Result 🏆</button>
+
+  </div>
+
+  <p class="small">
+    Created by Rohan Industries 😂<br>
+    No refunds. No complaints. Only comedy.
+  </p>
+
+</div>
+
+<script>
+
+const result = document.getElementById("result");
+
+function start() {
+  result.innerHTML =
+    "🔍 INVESTIGATION COMPLETE!<br><br>" +
+    "Shreya Dii is guilty of making Rohan's life 200% more entertaining! 😂";
+
+  document.getElementById("buttons").style.display = "block";
+}
+
+const excuses = [
+  "Your Honour! I am innocent. My phone sent the message automatically! 📱😂",
+  "I didn't disturb Dii. I was just testing her patience! 🤣",
+  "I am not annoying. I am a premium entertainment service! 😎",
+  "I was born innocent. Then I became Rohan. 💀",
+  "My brain is currently under maintenance. Please try again later! 🤖"
+];
+
+const punishments = [
+  "GUILTY! Your punishment is to tolerate Rohan's jokes FOREVER! 😂",
+  "You are sentenced to receive unlimited silly messages! 📩",
+  "You must accept that Rohan is always right. (Even when he's wrong.) 🤣",
+  "Your Wi-Fi password is now: RohanIsTheBoss123 😂",
+  "You have been promoted to Head of Rohan's Complaint Department! 🏢"
+];
+
+function excuse() {
+  let random = Math.floor(Math.random()*excuses.length);
+  result.innerHTML = "👨‍⚖️ ROHAN'S DEFENCE:<br><br>" + excuses[random];
+}
+
+function punishment() {
+  let random = Math.floor(Math.random()*punishments.length);
+  result.innerHTML = "🔨 COURT'S DECISION:<br><br>" + punishments[random];
+}
+
+function award() {
+  result.innerHTML =
+    "🏆 OFFICIAL AWARD 🏆<br><br>" +
+    "SHREYA DII<br>" +
+    "World's No.1 Sister for Tolerating Rohan! 😂<br><br>" +
+    "Signed: Chief Trouble Maker – Rohan 😎";
+}
+
+</script>
+
+</body>
+</html>
